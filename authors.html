@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Автори проекту</title>
+    <style>
+        body { 
+            background-color: #000000; 
+            color: #ffffff; 
+            font-family: 'Arial', sans-serif; 
+            margin: 0; 
+            text-align: center; 
+        }
+        nav { 
+            padding: 30px; 
+            border-bottom: 1px solid #222; 
+        }
+        nav a { 
+            color: #ffffff; 
+            text-decoration: none; 
+            margin: 0 20px; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            transition: 0.3s;
+        }
+        nav a:hover { color: #EB504E; }
+        .authors-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 50px 20px;
+        }
+        .card { 
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            border: 1px solid #333; 
+            padding: 30px; 
+            background: #0a0a0a; 
+            transition: 0.4s;
+        }
+        .card:hover {
+            border-color: #EB504E;
+            transform: translateY(-10px);
+        }
+
+        h2 { color: #EB504E; font-size: 1.2rem; text-transform: uppercase; }
+        .role { color: #888; font-style: italic; margin-bottom: 15px; display: block; }
+        
+        .sh-mark { 
+            margin-top: 40px; 
+            font-weight: bold; 
+            color: #EB504E; 
+            font-size: 1.5rem; 
+            border: 2px solid #EB504E; 
+            display: inline-block; 
+            padding: 5px 15px; 
+            letter-spacing: 3px;
+        }
+        .footer-note { 
+            margin-top: 30px; 
+            color: #444; 
+            font-size: 0.8rem; 
+            padding-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="topic.html">Тема</a>
+        <a href="authors.html">Автори</a>
+    </nav>
+    <h1 style="margin-top: 50px; color: #EB504E;">Команда розробників</h1>
+    <div class="authors-container">
+        <div class="card">
+            <span class="role">Головний ідеолог та історик</span>
+            <h2>Святослав Шпаченко</h2>
+            <p>Людина, яка вигадала цей проект і змусила всіх інших працюват.</p>
+        </div>
+        <div class="card">
+            <span class="role">Суворий кодер та верстальник</span>
+            <h2>Святослав Шпаченко</h2>
+            <p>Відповідає за кожен піксель і за те, щоб червоний колір #EB504E виглядав максимально епічно.</p>
+        </div>
+        <div class="card">
+            <span class="role">Креативний директор та дегустатор кави</span>
+            <h2>Святослав Шпаченко</h2>
+            <p>Стежить за атмосферою сайту та за тим, щоб перші дві особистості не надто серйозно до всього ставилися.</p>
+        </div>
+    </div>
+    <div class="sh-mark">ШШ</div>
+</body>
+</html>
